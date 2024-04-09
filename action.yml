@@ -15,5 +15,5 @@ inputs:
     description: "repo excludes. Use, separate"
     require: false
 runs:
-  using: "node16"
+  using: "node20"
   main: "dist/index.js"
