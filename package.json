@@ -1,7 +1,7 @@
 {
     "name": "@kungfu-trader/action-update-dependencies-version",
     "version": "1.0.0-alpha.0",
-    "repository": "https://github.com/kungfu-trader/action-update-dependencies-version",
+    "repository": "https://github.com/kungfu-systems/action-update-dependencies-version",
     "author": "Kungfu",
     "license": "Apache-2.0",
     "scripts": {
